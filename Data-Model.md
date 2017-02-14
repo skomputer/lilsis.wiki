@@ -2,7 +2,7 @@
 
 For the most part, data in LittleSis can be divided into two types: user and wiki. User data is information associated with users, groups, and other website-related data. These tables not "public" in the same way the wiki data is. 
 
-The data is stored in a relatioable database and all models have 'id' as their primary key. 
+The data is stored in a relational database and all models have 'id' as their primary key. 
 
 ## [Entity](https://github.com/skomputer/lilsis/blob/master/app/models/entity.rb)
 
