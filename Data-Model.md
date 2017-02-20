@@ -82,3 +82,5 @@ Besides having a primary type of either "Org" or "Person", entities can have a n
 | 37 | Couple                      | Couple                          |          1 |      NULL |    1 |
 +----+-----------------------------+---------------------------------+------------+-----------+-
 ```
+The column 'has_fields' indicates if there is a table and model with additional information for that particular type. Some types such as Business Person and School have their own table with special fields for those types. Others like labor unions and political parity do not. 
+
