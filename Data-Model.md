@@ -84,3 +84,14 @@ Besides having a primary type of either "Org" or "Person", entities can have a n
 ```
 The column 'has_fields' indicates if there is a table and model with additional information for that particular type. Some types such as Business Person and School have their own table with special fields for those types. Others like labor unions and political parity do not. 
 
+## Relationship
+
+A relationship represents a connection between two entities. There are 12 types of relationships in LittleSis. For some relationship type this is a directionality directionality and the following conventions apply: 
+
+* Entity1 has a position within Entity2
+* Entity1 attended school at Entity2
+* Entity1 is a member of Entity2
+* Entity1 made a donation to Entity2
+* Entity1 lobbied Entity2
+* Entity1 is an owner of Entity2
+
