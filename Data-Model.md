@@ -49,3 +49,6 @@ A relationship represents a connection between two entities. There are 12 types 
 * Entity1 lobbied Entity2
 * Entity1 is an owner of Entity2
 
+As with Entity, relationships also have types that contain additional fields. Each relationship can only be of one type. 
+
+
